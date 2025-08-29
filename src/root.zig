@@ -1,6 +1,6 @@
 inline fn parseTemperatureFastNonNeg(str: [*]const u8) i16 {
-    const short = 10 * (str[0] - '0') + str[2] - '0';
-    const long = @as(i16, 100) * (str[0] - '0') + 10 * (str[1] - '0') + str[3] - '0';
+    const short = 10 *% (str[0] -% '0') + str[2] -% '0';
+    const long = @as(i16, 100) * (str[0] -% '0') + @as(i16, 10) * (str[1] -% '0') + str[3] -% '0';
 
     return if (str[1] == '.') short else long;
 }
